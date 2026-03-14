@@ -1,0 +1,9 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Mortar body -->
+  <path d="M 20 40 L 80 40 L 65 95 L 35 95 Z" fill="#4A0E4E" stroke="#2E0830" stroke-width="4"/>
+  <rect x="15" y="25" width="70" height="15" rx="5" fill="#800080" stroke="#2E0830" stroke-width="2"/>
+  <!-- Pestle -->
+  <path d="M 40 5 L 60 5 L 50 50 Z" fill="#FFD700" stroke="#DAA520" stroke-width="2"/>
+  <!-- Glow/Stars -->
+  <circle cx="20" cy="20" r="3" fill="#FFD700"/><circle cx="80" cy="20" r="4" fill="#FFD700"/><circle cx="85" cy="60" r="2" fill="#FFD700"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="50" cy="50" r="45" fill="#A0522D" stroke="#800000" stroke-width="4"/>
+  <circle cx="50" cy="50" r="35" fill="#CD853F"/>
+  <!-- Peanut chunks -->
+  <circle cx="50" cy="50" r="8" fill="#8B4513"/><circle cx="35" cy="40" r="6" fill="#8B4513"/><circle cx="65" cy="60" r="7" fill="#8B4513"/>
+  <path d="M 30 60 Q 50 70 70 60" stroke="#A0522D" stroke-width="3" fill="none"/>
+</svg>

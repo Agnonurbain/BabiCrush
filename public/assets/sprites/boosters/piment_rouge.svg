@@ -1,0 +1,7 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <path d="M 30 80 Q 50 90 80 40 Q 90 20 70 20 Q 50 50 30 80 Z" fill="#FF0000" stroke="#8B0000" stroke-width="4"/>
+  <!-- Stem -->
+  <path d="M 70 20 Q 60 10 50 15" stroke="#008000" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <!-- Highlight -->
+  <path d="M 65 30 Q 55 50 40 70" stroke="#FF6347" stroke-width="3" stroke-linecap="round" fill="none"/>
+</svg>

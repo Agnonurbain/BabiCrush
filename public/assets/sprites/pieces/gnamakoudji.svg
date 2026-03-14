@@ -1,0 +1,8 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <rect x="25" y="20" width="50" height="70" rx="5" fill="#F4C430" stroke="#DAA520" stroke-width="4"/>
+  <rect x="20" y="15" width="60" height="10" rx="2" fill="#E6B800"/>
+  <path d="M 35 20 L 35 80 M 50 20 L 50 80 M 65 20 L 65 80" stroke="#DAA520" stroke-width="2" opacity="0.5"/>
+  <!-- Lime slice -->
+  <circle cx="75" cy="30" r="15" fill="#32CD32" stroke="#228B22" stroke-width="3"/>
+  <circle cx="75" cy="30" r="10" fill="#98FB98"/>
+</svg>
